@@ -20,5 +20,10 @@ const map = [
 console.log("Esimene aare " + map[1][1])
 
 for (let y = 0; y < map.length; y++) {
-    console.log(map[y])
+    let row = map[y];
+
+    for (let x = 0; x < row.length; x++) {
+        let tile = row[x];
+        console.log("X = " + x + ", Y = " + y + " on: " + tile);
+    }
 }
